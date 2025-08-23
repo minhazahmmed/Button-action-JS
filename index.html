@@ -23,7 +23,7 @@
 } */
 
 /* style for comment feature code */
- .btn{
+ /* .btn{
     background-color: blue;
     color: white;
     padding:10px;
@@ -40,14 +40,14 @@
     border-radius: 10px;
     background-color: lightskyblue;
     width: 600px;
-}
+} */
 
    </style>
 </head>
 <body>
 
 <!-- ---------------------------------------------------------------- -->
-<!-- Button color code (comment this code if not use) -->
+<!-- 1) Button color code (comment this code if not use) -->
 
 <!-- <button class="btn" onclick="makeRed()"> Red </button>
 <br>
@@ -92,8 +92,8 @@ document.getElementById('make-brown')
 
 
 
-<!-- Comment feature code (comment this code if not use) -->
- <h1>My comment feature</h1>
+<!-- 2) Comment feature code (comment this code if not use) -->
+ <!-- <h1>My comment feature</h1>
 <section>
     <div id="comment-container">
     <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint quisquam tempore, nemo est aut maiores adipisci deserunt? Aliquam, eligendi veniam!</p>
@@ -127,7 +127,33 @@ document.getElementById('make-brown')
 
 
 
-</script>
+</script> -->
+
+<!-- 3) button enabled and disabled using proper text -->
+  <input type="text" id="input-text" placeholder="Write delete">
+     <button class="button" id="delete" disabled>Delete</button>
+
+
+
+
+    <script>
+        document.getElementById('input-text')
+        .addEventListener('keyup', function(){
+            const type = event.target.value;
+          const deleteBtn = document.getElementById('delete');
+          if(type==='delete'){
+            console.log('delete type successful');
+            deleteBtn.removeAttribute('disabled');
+          }
+            else{
+                console.log('not type');
+                deleteBtn.setAttribute('disabled',true);
+            }
+          
+
+
+        })
+    </script>
 
 </body>
 </html>

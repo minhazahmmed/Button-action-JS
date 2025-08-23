@@ -9,18 +9,29 @@
     </style>
 </head>
 <body>
-    
-     <button class="button" id="mouse">Mouse hover effect</button>
+    <input type="text" id="input-text" placeholder="Write delete">
+     <button class="button" id="delete" disabled>Delete</button>
 
 
 
 
     <script>
-   document.getElementById('mouse')
-   .addEventListener('mousemove', function(){
-    console.log('mouse move')
-   })
+        document.getElementById('input-text')
+        .addEventListener('keyup', function(){
+            const type = event.target.value;
+          const deleteBtn = document.getElementById('delete');
+          if(type==='delete'){
+            console.log('delete type successful');
+            deleteBtn.removeAttribute('disabled');
+          }
+            else{
+                console.log('not type');
+                deleteBtn.setAttribute('disabled',true);
+            }
+          
 
+
+        })
     </script>
 </body>
 </html>
