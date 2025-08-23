@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+ 
+   <style>
+   
+/* style for button color code */
+
+/* .btn{
+    background-color: antiquewhite;
+    padding:6px;
+    width: 300px;
+    height: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    border-color: darkgreen;
+    color: black;
+} */
+
+/* style for comment feature code */
+ .btn{
+    background-color: blue;
+    color: white;
+    padding:10px;
+   border:none ;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+.comment{
+    border: 1px solid blue;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: lightskyblue;
+    width: 600px;
+}
+
+   </style>
+</head>
+<body>
+
+<!-- ---------------------------------------------------------------- -->
+<!-- Button color code (comment this code if not use) -->
+
+<!-- <button class="btn" onclick="makeRed()"> Red </button>
+<br>
+<button class="btn" onclick="makeYellow()">Yellow</button>
+<br>
+<button class="btn" onclick="makeBlue()"> Blue </button>
+<br>
+<button class="btn" onclick="makeViolet()">Violet</button>
+<br>
+<button class="btn" onclick="makeGreen()">Green</button>
+<br>
+<button class="btn" id="make-brown">Brown</button>
+    
+
+<script>
+function makeRed(){
+    document.body.style.backgroundColor = 'red';
+}
+function makeYellow(){
+    document.body.style.backgroundColor = 'yellow';
+}
+function makeBlue(){
+    document.body.style.backgroundColor = 'blue';
+}
+function makeViolet(){
+    document.body.style.backgroundColor = 'violet';
+}
+function makeGreen(){
+    document.body.style.backgroundColor = 'green';
+}
+
+
+// addEventListener() method
+
+document.getElementById('make-brown')
+.addEventListener('click', function makeBrown(){
+    document.body.style.backgroundColor = 'brown';
+})
+
+</script> -->
+<!-- --------------------------------------------------------------------- -->
+
+
+
+<!-- Comment feature code (comment this code if not use) -->
+ <h1>My comment feature</h1>
+<section>
+    <div id="comment-container">
+    <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint quisquam tempore, nemo est aut maiores adipisci deserunt? Aliquam, eligendi veniam!</p>
+
+    <p class="comment">Officia officiis beatae mollitia a quos similique quo non consequatur ex neque, nesciunt iste deleniti ut esse, repellat qui exercitationem.</p>
+
+    </div>
+    <textarea name="" id="text-box" cols="80" rows="10"></textarea>
+    <br><br>
+    <button class="btn" id="btn-comment">Comment</button>
+</section>
+
+<script>
+  document.getElementById('btn-comment')
+  .addEventListener('click', function(){
+    const textBox = document.getElementById('text-box');
+    const newComment = textBox.value;
+
+    const abba = document.getElementById('comment-container');
+
+
+    const notunBox = document.createElement('p');
+    notunBox.classList.add('comment');
+    notunBox.innerText = newComment;
+
+    abba.appendChild(notunBox);
+   textBox.value='';
+
+
+  })
+
+
+
+</script>
+
+</body>
+</html>
