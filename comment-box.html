@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener Practice</title>
+
+   <style>
+    .btn{
+    background-color: blue;
+    color: white;
+    padding:10px;
+   border:none ;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+.comment{
+    border: 1px solid blue;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: lightskyblue;
+    width: 600px;
+   
+}
+   </style>
+  
+</head>
+<body>
+<h1>My comment feature</h1>
+<section>
+    <div id="comment-container">
+    <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint quisquam tempore, nemo est aut maiores adipisci deserunt? Aliquam, eligendi veniam!</p>
+
+    <p class="comment">Officia officiis beatae mollitia a quos similique quo non consequatur ex neque, nesciunt iste deleniti ut esse, repellat qui exercitationem.</p>
+
+    </div>
+    <textarea name="" id="text-box" cols="80" rows="10"></textarea>
+    <br><br>
+    <button class="btn" id="btn-comment">Comment</button>
+</section>
+
+<script>
+  document.getElementById('btn-comment')
+  .addEventListener('click', function(){
+    const textBox = document.getElementById('text-box');
+    const newComment = textBox.value;
+
+    const abba = document.getElementById('comment-container');
+
+
+    const notunBox = document.createElement('p');
+    notunBox.classList.add('comment');
+    notunBox.innerText = newComment;
+
+    abba.appendChild(notunBox);
+   textBox.value='';
+
+
+  })
+
+
+
+</script>
+
+
+</body>
+</html>

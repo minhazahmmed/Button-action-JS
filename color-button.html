@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+ 
+   <style>
+    
+
+.btn{
+    background-color: antiquewhite;
+    padding:6px;
+    width: 300px;
+    height: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    border-color: darkgreen;
+    color: black;
+}
+   </style>
+</head>
+<body>
+
+<button class="btn" onclick="makeRed()"> Red </button>
+<br>
+<button class="btn" onclick="makeYellow()">Yellow</button>
+<br>
+<button class="btn" onclick="makeBlue()"> Blue </button>
+<br>
+<button class="btn" onclick="makeViolet()">Violet</button>
+<br>
+<button class="btn" onclick="makeGreen()">Green</button>
+<br>
+<button class="btn" id="make-brown">Brown</button>
+    
+
+<script>
+function makeRed(){
+    document.body.style.backgroundColor = 'red';
+}
+function makeYellow(){
+    document.body.style.backgroundColor = 'yellow';
+}
+function makeBlue(){
+    document.body.style.backgroundColor = 'blue';
+}
+function makeViolet(){
+    document.body.style.backgroundColor = 'violet';
+}
+function makeGreen(){
+    document.body.style.backgroundColor = 'green';
+}
+
+
+// addEventListener() method
+
+document.getElementById('make-brown')
+.addEventListener('click', function makeBrown(){
+    document.body.style.backgroundColor = 'brown';
+})
+
+</script>
+</body>
+</html>
